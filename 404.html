@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bebesiktas FC · nos hemos mudado</title>
+<meta http-equiv="refresh" content="2;url=https://bebesiktas.web.app/">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;font:16px/1.5 system-ui,sans-serif;color:#fff;background:radial-gradient(circle at 50% 35%,#4a0c30 0,#1a0612 50%,#0b0610 80%)}
+  h1{font-size:30px;margin:0 0 8px} a{color:#ff2f8e;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>Bebesiktas FC se ha mudado</h1>
+  <p>La app del equipo ahora es privada y se entra con Google en<br><a href="https://bebesiktas.web.app/">bebesiktas.web.app</a></p>
+  <p style="opacity:.7;font-size:14px">Si tenías instalada la app antigua, desinstálala e instala la nueva.</p>
+</main>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister()));
+  if (window.caches) caches.keys().then(k => k.forEach(n => caches.delete(n)));
+  setTimeout(() => location.replace('https://bebesiktas.web.app/'), 1500);
+</script>
+</body>
+</html>
